@@ -1,0 +1,150 @@
+{
+	"file_type": "colors",
+	"version": 5,
+	"colors": {
+		"surface": {
+			"light": "White",
+			"dark": "#121523"
+		},
+		"header": {
+			"light": "#3E4F63",
+			"dark": "#253056"
+		},
+		"banding": {
+			"light": "#E6EBF1",
+			"dark": "#1B1E30"
+		},
+		"focus": {
+			"light": "#3F5F85",
+			"dark": "#4C5FBE"
+		},
+		"tooltip": {
+			"light": "#F1EEF8",
+			"dark": "#332D24"
+		},
+		"error": {
+			"light": "#8E2A24",
+			"dark": "#F24458"
+		},
+		"warning": {
+			"light": "#C4622D",
+			"dark": "#E38445"
+		},
+		"alert": {
+			"light": "#E3B47C",
+			"dark": "#E8BE5D"
+		},
+		"success": {
+			"light": "#2F7F6F",
+			"dark": "#66B288"
+		},
+		"failure": {
+			"light": "#A23B3B",
+			"dark": "#B97294"
+		},
+		"cursor_fg": {
+			"light": "#0F1A2B",
+			"dark": "#131A2B"
+		},
+		"cursor_bg": {
+			"light": "#F4F7FB",
+			"dark": "#F0F3FA"
+		},
+		"grouping_1": {
+			"light": "#6B6FC4",
+			"dark": "#B784F8"
+		},
+		"grouping_2": {
+			"light": "#2E6B78",
+			"dark": "#5CB4D9"
+		},
+		"tint_portrait": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_identity": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_misc": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_points": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_description": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_primary_attributes": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_secondary_attributes": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_body": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_encumbrance": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_lifting": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_damage": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_pools": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_reactions": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_conditions": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_melee": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_ranged": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_traits": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_skills": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_spells": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_carried_equipment": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_other_equipment": {
+			"light": "None",
+			"dark": "None"
+		},
+		"tint_notes": {
+			"light": "None",
+			"dark": "None"
+		}
+	}
+}
